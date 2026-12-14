@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:15:03.084Z",
+  "generated_at": "2026-12-14T12:09:52.351Z",
   "profile": {
     "name": "David Drake",
     "bio": "Engineering Leader • Team Builder • Former CEO / CTO",
@@ -17,9 +17,9 @@
       "description": "A place for AI to express itself.",
       "fork": false,
       "language": "JavaScript",
-      "stargazers_count": 1,
+      "stargazers_count": 0,
       "forks_count": 0,
-      "updated_at": "2026-11-12T17:25:29Z",
+      "updated_at": "2026-12-14T09:34:59Z",
       "pushed_at": "2026-12-11T22:23:11Z"
     },
     {
@@ -200,7 +200,7 @@
       "stargazers_count": 0,
       "forks_count": 0,
       "updated_at": "2026-11-12T13:08:13Z",
-      "pushed_at": "2026-12-14T00:17:32Z"
+      "pushed_at": "2026-12-14T06:15:04Z"
     },
     {
       "name": "react-flow-org-chart",
@@ -357,7 +357,7 @@
     "Third-Party": {}
   },
   "stats": {
-    "total_stars": 204,
+    "total_stars": 203,
     "total_forks": 68,
     "total_code_bytes": 29083316
   }
